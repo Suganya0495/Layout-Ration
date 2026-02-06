@@ -1,0 +1,41 @@
+footer {
+            background-color: #3b3f78;
+        }
+        footer a {
+            color: #dcdcff;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        footer a:hover {
+            text-decoration: underline;
+            color: #ffffff;
+        }
+        .footer-text {
+            color: #dcdcff;
+            font-size: 13px;
+        }    
+
+.content-box {
+            max-width: 900px;
+        }
+        .faq-title {
+            font-size: 13px;
+            color: #6c757d;
+        }
+        .accordion-button {
+            font-size: 14px;
+        }
+        .contact-box {
+            background: #f8f9fb;
+            border-radius: 6px;
+        }
+        .contact-item {
+            font-size: 14px;
+        }
+        .contact-icon {
+            font-size: 18px;
+            color: #6c757d;
+        }        
+        body {
+  font-family: 'Inter', sans-serif;
+}

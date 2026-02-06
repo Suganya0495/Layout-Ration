@@ -1,0 +1,31 @@
+footer {
+            background-color: #3b3f78;
+        }
+        footer a {
+            color: #dcdcff;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        footer a:hover {
+            text-decoration: underline;
+            color: #ffffff;
+        }
+        .footer-text {
+            color: #dcdcff;
+            font-size: 13px;
+        }    
+
+.content-box {
+            max-width: 900px;
+        }
+        h5 {
+            font-weight: 600;
+            margin-top: 1.5rem;
+        }
+        p, li {
+            font-size: 14px;
+            color: #333;
+        }  
+        body {
+  font-family: 'Inter', sans-serif;
+}      

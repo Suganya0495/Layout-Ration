@@ -1,0 +1,107 @@
+footer {
+            background-color: #3b3f78;
+        }
+        footer a {
+            color: #dcdcff;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        footer a:hover {
+            text-decoration: underline;
+            color: #ffffff;
+        }
+        .footer-text {
+            color: #dcdcff;
+            font-size: 13px;
+        }    
+
+.form-wrapper {
+            max-width: 800px;
+            margin: 40px auto;
+        }
+
+        /* Step Indicator */
+        .steps {
+            display: flex;
+            justify-content: space-between;
+            position: relative;
+            margin-bottom: 30px;
+        }
+
+        .steps::before {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: #d0d4dc;
+            z-index: 0;
+        }
+
+        .step {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: #d0d4dc;
+            color: #fff;
+            text-align: center;
+            line-height: 32px;
+            font-size: 14px;
+            z-index: 1;
+        }
+
+        .step.active {
+            background: #3b3f78;
+        }
+
+        h6 {
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .sub-text {
+            font-size: 12px;
+            color: #6c757d;
+            margin-bottom: 20px;
+        }
+
+        .form-label {
+            font-size: 13px;
+            font-weight: 500;
+        }
+
+        .form-control {
+            font-size: 14px;
+        }
+
+        .btn-add {
+            background-color: #3b3f78;
+            color: #fff;
+            font-size: 12px;
+            padding: 5px 12px;
+        }
+
+        .btn-add:hover {
+            background-color: #2f3260;
+            color: #fff;
+        }
+
+        table {
+            font-size: 13px;
+        }
+
+        .btn-prev {
+            background-color: #dee2e6;
+            font-size: 13px;
+        }
+
+        .btn-next {
+            background-color: #3b3f78;
+            color: #fff;
+            font-size: 13px;
+            padding: 6px 18px;
+        } 
+        body {
+  font-family: 'Inter', sans-serif;
+}       

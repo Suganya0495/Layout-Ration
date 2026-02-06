@@ -1,0 +1,49 @@
+footer {
+            background-color: #3b3f78;
+        }
+        footer a {
+            color: #dcdcff;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        footer a:hover {
+            text-decoration: underline;
+            color: #ffffff;
+        }
+        .footer-text {
+            color: #dcdcff;
+            font-size: 13px;
+        }    
+
+ .login-box {
+            max-width: 420px;
+            margin: auto;
+            margin-top: 80px;
+        }
+        .login-title {
+            font-weight: 600;
+            margin-bottom: 25px;
+        }
+        .form-label {
+            font-size: 13px;
+            font-weight: 500;
+        }
+        .form-control {
+            font-size: 14px;
+        }
+        .btn-login {
+            background-color: #3b3f78;
+            color: #fff;
+            font-size: 14px;
+        }
+        .btn-login:hover {
+            background-color: #2f3260;
+            color: #fff;
+        }
+        .forgot-link, .register-link {
+            font-size: 12px;
+            text-decoration: none;
+        }    
+        body {
+  font-family: 'Inter', sans-serif;
+}   

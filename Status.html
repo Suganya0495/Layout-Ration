@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>G Portal Navbar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com" rel="stylesheet">
+<!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/Status.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+    <div class="container">
+ <!-- Brand -->
+        <a class="navbar-brand fw-bold" href="#">G Portal</a>
+ <!-- Toggler (Mobile) -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+ <!-- Menu -->
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav align-items-center gap-2">
+                <li class="nav-item">
+                    <a class="nav-link active" href="Home.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="About.html">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="Contact.html">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a class="btn btn-primary btn-sm px-3" href="Login.html">Login</a>
+                </li></ul></div></div>
+</nav>
+<div class="page-wrap">
+    <div class="page-title">Download Ration Card</div>
+<!-- Top Content -->
+    <div class="row justify-content-center align-items-center mt-3">
+<!-- Image -->
+      <div class="col-md-5 d-flex justify-content-center mb-3 mb-md-0">
+        <div class="img-box">
+          <!-- Replace with your ration card image -->
+          <img src="images/Submit.png" alt="Ration Card">
+        </div></div>
+<!-- Details -->
+      <div class="col-md-5">
+        <div class="info-text"><span>Application Status</span></div>
+        <div class="info-text"><span>Application Number:</span> RC2024001234</div>
+        <div class="info-text"><span>Applicant Name:</span> Priya Sharma</div>
+        <div class="info-text"><span>Application Date:</span> 2024-07-20</div>
+<div class="status-pill">Current Status: Approved</div>
+      </div></div>
+ <!-- Buttons -->
+    <div class="d-flex justify-content-center gap-3 mt-5 flex-wrap">
+      <button class="btn-main" id="downloadBtn">Download PDF</button>
+      <button class="btn-light-custom" onclick="window.print()">Print</button>
+    </div>
+<!-- Success Message -->
+    <div class="success-bar" id="successMsg">
+      Download Successfully!!!!
+    </div></div>
+<!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    const downloadBtn = document.getElementById("downloadBtn");
+    const successMsg = document.getElementById("successMsg");
+    downloadBtn.addEventListener("click", function () {
+// Show success message
+      successMsg.style.display = "block";
+// Hide after 3 seconds
+      setTimeout(() => {
+        successMsg.style.display = "none";
+      }, 3000); });
+  </script>
+<footer class="py-3 mt-5">
+    <div class="container text-center">
+<!-- Footer Links -->
+        <div class="d-flex justify-content-center gap-4 mb-2 flex-wrap">
+            <a href="#">Terms of Service</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Accessibility</a>
+        </div>
+<!-- Copyright -->
+        <div class="footer-text">
+            © 2024 Ration Card Services. All rights reserved.
+        </div></div>
+</footer>        
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

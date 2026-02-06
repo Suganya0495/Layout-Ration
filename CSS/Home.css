@@ -1,0 +1,44 @@
+.hero {
+            
+            min-height: 500px;
+            position: relative;
+            border-radius: 6px;
+        }
+        .hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.45);
+            border-radius: 6px;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+        .btn-primary {
+            background-color: #4b4aa5;
+            border: none;
+        }
+        .btn-outline-light:hover {
+            color: #000;
+        }
+
+footer {
+            background-color: #3b3f78;
+        }
+        footer a {
+            color: #dcdcff;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        footer a:hover {
+            text-decoration: underline;
+            color: #ffffff;
+        }
+        .footer-text {
+            color: #dcdcff;
+            font-size: 13px;
+        } 
+        body {
+  font-family: 'Inter', sans-serif;
+}       
